@@ -1,0 +1,7 @@
+query = """
+SELECT TrackId, COUNT(*) AS purchases
+FROM InvoiceLine
+GROUP BY TrackId
+"""
+
+df = (%sql $query).DataFrame()

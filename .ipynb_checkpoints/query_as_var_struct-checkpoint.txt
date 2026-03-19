@@ -1,0 +1,10 @@
+query = """
+SELECT TrackId, COUNT(*) AS purchases
+FROM InvoiceLine
+GROUP BY TrackId
+"""
+
+result = %sql $query
+
+df = result.DataFrame()
+df.head()

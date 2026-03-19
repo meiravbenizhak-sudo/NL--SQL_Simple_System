@@ -1,0 +1,37 @@
+PROJECT MAP
+
+1. Database
+   - chinook.db
+   - להבין את הסכמה והטבלאות
+
+2. Python DB Connection
+   - database.py
+   - SQLAlchemy / SQLite connection
+
+3. LLM SQL Agent
+   - sql_agent.py
+   - שאלה באנגלית → יצירת SQL → הרצת query
+
+4. API Layer
+   - main.py (FastAPI)
+   - endpoint: /ask
+
+5. Frontend
+   - streamlit_app.py
+   - ממשק לשאילת שאלות
+
+PIPELINE
+
+User
+ ↓
+Streamlit UI
+ ↓
+FastAPI
+ ↓
+LLM SQL Agent
+ ↓
+SQL query
+ ↓
+SQLite database
+ ↓
+Results
